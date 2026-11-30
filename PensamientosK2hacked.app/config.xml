@@ -1,0 +1,47 @@
+﻿<config>
+	<camera w="1920" h="1080" />
+	<calibration w="1" h="1" x="0" y="0" />
+	<!--
+		Kinect1 = 320x240 640x480 1280x960
+		Kinect2 ignora resolucion: siempre es FullHD 1920x1080
+	-->
+	
+	<metodo x="100" y="-60" tiempo="2"/>
+	
+	<suavizado dist="5" value="80" />
+	
+	<frases orden="true" imagen="data/globo2.png" x="0" y="0" w="100" h="100" textx="12" texty="10" textw="72" texth="72" >
+		<frase> <font color="FFFFFFF" face="Times New Roman Bold" size="14"><b>Frase 1</b></font></frase>
+		<frase> <font color="FFFFFFF" face="Times New Roman Bold" size="14"><b>Frase 2</b></font></frase>
+		<frase> <font color="FFFFFFF" face="Times New Roman Bold" size="14"><b>Frase 3</b></font></frase>
+		<frase> <font color="FFFFFFF" face="Times New Roman Bold" size="14"><b>Frase 4</b></font></frase>
+		<frase> <font color="FFFFFFF" face="Times New Roman Bold" size="14"><b>Frase 5</b></font></frase>
+	</frases>
+	
+	<frasesSeguras tecla="S" >
+		<frase>Segura 1</frase>
+		<frase>Segura 2</frase>
+	</frasesSeguras>
+
+	<!--
+	<frasesExternas url="https://twitter.com/search?q=%40cubensistwit&f=tweets" >
+		<![CDATA[.+TweetTextSize.*?>(.+)</p>]]>
+	</frasesExternas>
+	<!--
+		URL
+			ruta que se solicitará cuando sea necesaria una frase (al aparecer alguien)
+		REGEXP
+			regular expresion a aplicar sobre lo obtenido de la URL.
+			se seguirá ejecutando la RegExp, hasta llegar a al ultima coincidencia
+			se utilizará la ultima coincidencia como "frase" para el pensamiento.
+			(debe ser un CDATA para poder utilizar todos los simbolos necesarios)
+	-->
+	
+	<adornos>
+		<adorno imagen="data/bola.png" x="20" y="115" value="60" w="18" h="18" />
+		<adorno imagen="data/bola2.png" x="10" y="130" value="40" w="12" h="12" />
+	</adornos>
+	
+	<mosca imagen="data/mosca.png" />	
+	
+</config>

@@ -1,0 +1,14 @@
+/adt*.tmp/
+/log/
+*.log
+*.tmp
+Thumbs.db
+Desktop.ini
+.DS_Store
+/.idea/
+/.vs/
+/PensamientosK2.app.rar
+/refs/KinectSDK-v2.0_1409-Setup.exe
+**/Copia de */
+**/Backup_old/
+**/Pensamientos_*/
